@@ -1,0 +1,124 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #89CFF0, #5DADE2);
+  color: white;
+}
+
+.center {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  text-align: center;
+}
+
+h1 {
+  font-size: 3rem;
+}
+
+button {
+  margin: 10px;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 20px;
+  background: white;
+  color: #3498db;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  transform: scale(1.1);
+  background: #d6ecff;
+}
+
+.fade {
+  opacity: 0;
+  animation: fadeIn 1s forwards;
+}
+
+.delay {
+  animation-delay: 1s;
+}
+
+@keyframes fadeIn {
+  to {
+    opacity: 1;
+  }
+}
+
+.heart {
+  font-size: 2rem;
+  animation: bounce 1s infinite;
+}
+
+@keyframes bounce {
+  50% {
+    transform: translateY(-10px);
+  }
+}
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #89CFF0, #5DADE2);
+  color: white;
+  padding: 20px;
+}
+
+.center {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  text-align: center;
+}
+
+/* Responsive text */
+h1 {
+  font-size: clamp(1.8rem, 5vw, 3rem);
+}
+
+p {
+  font-size: clamp(1rem, 3vw, 1.3rem);
+  max-width: 400px;
+}
+
+/* Buttons */
+button {
+  margin: 10px;
+  padding: 10px 18px;
+  border: none;
+  border-radius: 20px;
+  background: white;
+  color: #3498db;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+  width: auto;
+  max-width: 90%;
+}
+
+button:hover {
+  transform: scale(1.1);
+  background: #d6ecff;
+}
+
+/* Fix moving button overflow */
+button:active {
+  transform: scale(0.95);
+}
+
+/* Mobile tweak */
+@media (max-width: 480px) {
+  .center {
+    padding: 10px;
+  }
+
+  button {
+    width: 100%;
+  }
+}
